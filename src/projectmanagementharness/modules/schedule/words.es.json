@@ -1,0 +1,11 @@
+{
+ "header": "| **Id** | **Actividad** | **Disciplina** | **Duración (días)** | **Predecesoras (desfase)** | **Inicio – fin temprano** | **Inicio – fin tardío** | **Holgura total** | **Crítica** |",
+ "curve_header": "| **Día** | **Costo acumulado** | **Avance financiero (%)** | **Horas-hombre acumuladas** | **Avance físico (%)** |",
+ "hours_header": "| **Disciplina** | **Horas-hombre** | **Participación (%)** |",
+ "yes": "sí",
+ "matters": [
+  "Las duraciones, los costos y las horas-hombre son los declarados por el proyecto; la estimación de costos según AACE International y la gestión según PMBOK o ISO 21500 aún no están en la biblioteca.",
+  "Las fechas se expresan en días hábiles desde el inicio: el calendario, los feriados y los recursos limitados no forman parte de este cálculo.",
+  "El avance físico se mide por horas-hombre, repartidas en forma uniforme en las fechas tempranas de cada actividad."
+ ]
+}

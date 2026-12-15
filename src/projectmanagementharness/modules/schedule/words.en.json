@@ -1,0 +1,11 @@
+{
+ "header": "| **Id** | **Activity** | **Discipline** | **Duration (days)** | **Predecessors (lag)** | **Early start – finish** | **Late start – finish** | **Total float** | **Critical** |",
+ "curve_header": "| **Day** | **Cumulative cost** | **Financial progress (%)** | **Cumulative man-hours** | **Physical progress (%)** |",
+ "hours_header": "| **Discipline** | **Man-hours** | **Share (%)** |",
+ "yes": "yes",
+ "matters": [
+  "Durations, costs and man-hours are those declared by the project; cost estimating to AACE International and management to PMBOK or ISO 21500 are not in the library yet.",
+  "Dates are working days from the start: the calendar, holidays and limited resources are not part of this calculation.",
+  "Physical progress is measured by man-hours, spread evenly over the early dates of each activity."
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "id": "example-small-plant",
+ "discipline": "project-management",
+ "system_type": "industrial",
+ "modules": [
+  "schedule"
+ ],
+ "publish": {},
+ "synthetic_data": true,
+ "imports": []
+}

@@ -1,0 +1,15 @@
+{
+  "id": "schedule",
+  "version": "1.0.0",
+  "title": "Schedule, critical path and S-curve (PM-PL-01)",
+  "question": "Which activities make the critical path, how long does the work take, how do cost and man-hours accumulate over time, and how many man-hours does each discipline need?",
+  "covers": "activity networks with finish-to-start links and lags in working days (CPM); cost and man-hours spread evenly over each activity at its early dates",
+  "entry_point": "projectmanagementharness.modules.schedule.module:ScheduleModule",
+  "template": "template.es.md",
+  "delivery": {
+    "es": ["01_Planificacion", "PM-PL-01_Cronograma_y_curva_S"],
+    "en": ["01_Planning", "PM-PL-01_Schedule_and_S-Curve"]
+  },
+  "requires": [],
+  "publishes": ["pm.schedule", "pm.s_curve", "pm.man_hours"]
+}

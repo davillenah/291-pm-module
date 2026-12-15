@@ -1,0 +1,14 @@
+{
+ "currency": "USD",
+ "period_days": 10,
+ "source": "planificación del ejemplo (valores ficticios)",
+ "activities": [
+  {"id": "A", "name": "Ingeniería básica", "discipline": "Gestión", "duration_days": 10, "cost": 8000, "man_hours": 320},
+  {"id": "B", "name": "Ingeniería de detalle eléctrica", "discipline": "Eléctrica", "duration_days": 15, "predecessors": ["A"], "cost": 12000, "man_hours": 480},
+  {"id": "C", "name": "Ingeniería de detalle civil", "discipline": "Civil", "duration_days": 12, "predecessors": ["A"], "cost": 9000, "man_hours": 360},
+  {"id": "D", "name": "Compra de equipos", "discipline": "Compras", "duration_days": 20, "predecessors": [{"id": "B", "lag_days": 2}], "cost": 60000, "man_hours": 80},
+  {"id": "E", "name": "Obra civil", "discipline": "Civil", "duration_days": 18, "predecessors": ["C"], "cost": 30000, "man_hours": 900},
+  {"id": "F", "name": "Montaje electromecánico", "discipline": "Eléctrica", "duration_days": 12, "predecessors": ["D", "E"], "cost": 25000, "man_hours": 960},
+  {"id": "G", "name": "Puesta en marcha", "discipline": "Eléctrica", "duration_days": 5, "predecessors": ["F"], "cost": 4000, "man_hours": 120}
+ ]
+}

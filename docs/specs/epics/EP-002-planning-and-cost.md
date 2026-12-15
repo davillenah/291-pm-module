@@ -1,5 +1,5 @@
 # EP-002 Planning and cost
-Harness: `291-pm-module` · Priority: 1 · Status: open
+Harness: `291-pm-module` · Priority: 1 · Status: in progress
 
 ## Goal
 Plan the work and estimate its cost.
@@ -13,7 +13,7 @@ What belongs to another harness: it is reached only through the communication co
 
 ## Stories
 - [ ] Research of the discipline.
-- [ ] `schedule` module.
+- [x] `schedule` module: critical path, S-curve and man-hours by discipline (CHG-002 keeps what is open).
 - [ ] `cost-estimate` module.
 
 ## Source in EPC-291

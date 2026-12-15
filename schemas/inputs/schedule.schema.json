@@ -1,0 +1,61 @@
+{
+ "title": "Inputs of schedule",
+ "type": "object",
+ "properties": {
+  "activities": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "cost": {
+      "type": "number"
+     },
+     "discipline": {
+      "type": "string"
+     },
+     "duration_days": {
+      "type": "number"
+     },
+     "id": {
+      "type": "string"
+     },
+     "man_hours": {
+      "type": "number"
+     },
+     "name": {
+      "type": "string"
+     },
+     "predecessors": {
+      "type": "array",
+      "items": {}
+     }
+    },
+    "additionalProperties": false,
+    "required": [
+     "cost",
+     "discipline",
+     "duration_days",
+     "id",
+     "man_hours",
+     "name"
+    ]
+   }
+  },
+  "currency": {
+   "type": "string"
+  },
+  "period_days": {
+   "type": "number"
+  },
+  "source": {
+   "type": "string"
+  }
+ },
+ "required": [
+  "activities",
+  "currency",
+  "period_days",
+  "source"
+ ],
+ "additionalProperties": false
+}
