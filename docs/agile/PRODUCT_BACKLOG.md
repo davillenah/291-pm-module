@@ -16,3 +16,9 @@ Scope: project management engineering harness. One discipline is finished before
 | EP-005 | Contracts and documents | Control contracts, changes and issued documents. | `docs/specs/epics/EP-005-contracts-and-documents.md` | 2 | open |
 | EP-006 | Deliverables | Issue the documents of the discipline in Spanish and English, rebuilt from templates on every run. | `docs/specs/epics/EP-006-deliverables.md` | 3 | open |
 | EP-007 | Contracts and integration | Exchange data with the other harnesses only through the versioned communication contract. | `docs/specs/epics/EP-007-contracts-and-integration.md` | 2 | open |
+
+## Changes
+
+| ID | Change | Impact | Paths | Priority | Status |
+|---|---|---|---|---|---|
+| CHG-001 | Knowledge of EPC-291 for project management copied to `knowledge/pmo` (unverified, English files only; Spanish rules, templates and scripts in the private `library/documents/epc-291`): PM² methodology, registers and reports, the project skeleton and the workflow commands. Next: turn the registers and the reports into the first modules of EP-002 and EP-006 | no module yet | `knowledge/pmo` | 2 | open |
